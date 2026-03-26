@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-SlackServer-7a4d76b9-c6bf-49dd-ba21-63ecc543fb9e</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="config.yaml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="TestBotCli/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.5" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.5" />
+    <PackageReference Include="SlackNet" Version="0.17.10" />
+<PackageReference Include="YamlDotNet" Version="16.3.0" />
+  </ItemGroup>
+</Project>
